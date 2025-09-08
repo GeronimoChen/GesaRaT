@@ -1,0 +1,23 @@
+CXX   = /sw/eb/sw/OpenMPI/4.0.5-GCC-10.2.0/bin/mpicxx
+CXXFLAGS = -O3 -pedantic -Wall -std=c++11 -fopenmp
+GSL_LIB = /sw/eb/sw/GSL/2.7-GCC-10.2.0/lib
+GSL_INC = /sw/eb/sw/GSL/2.7-GCC-10.2.0/include/gsl
+USE_EIGEN=1
+EIG_INC =  /sw/eb/sw/Eigen/3.4.0-GCCcore-10.2.0/include
+### gesa comment: this make file recipe is designed for
+### the Grace system located at Texas A and M University. 
+### The NLTE calculation and multi-thread calculation 
+### should be working in this recipe. 
+### Multi-node communication may not work. 
+### https://hprc.tamu.edu/
+include make.exec
+#### Gesa record a compiling example when using libtorch neural network structure
+#### g++ -std=c++17 -o atest gesaltenet.cpp -I /scratch/user/chenxingzhuo/DLTD/56_CPPTorch/libtorch/include/torch/csrc/api/include -I /scratch/user/chenxingzhuo/DLTD/56_CPPTorch/libtorch/include -L /scratch/user/chenxingzhuo/DLTD/56_CPPTorch/libtorch/lib -ltorch -ltorch_cpu -lc10 -D_GLIBCXX_USE_CXX11_ABI=0
+#### export LD_LIBRARY_PATH=/scratch/user/chenxingzhuo/DLTD/56_CPPTorch/libtorch/lib/:$LD_LIBRARY_PATH
+
+
+
+#### g++ -std=c++17 -o atest regression.cpp -I /scratch/user/chenxingzhuo/.conda/envs/pytorch/lib/python3.8/site-packages/torch/include/torch/csrc/api/include -I /scratch/user/chenxingzhuo/.conda/envs/pytorch/lib/python3.8/site-packages/torch/include -L /scratch/user/chenxingzhuo/.conda/envs/pytorch/lib/python3.8/site-packages/torch/lib -ltorch -ltorch_cpu -lc10 -D_GLIBCXX_USE_CXX11_ABI=0
+#### export LD_LIBRARY_PATH=/scratch/user/chenxingzhuo/.conda/envs/pytorch/lib/python3.8/site-packages/torch/lib/:$LD_LIBRARY_PATH
+
+

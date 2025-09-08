@@ -1,0 +1,13 @@
+CXX   = /usr/bin/mpicxx
+CXXFLAGS = -O3 -pedantic -Wall -std=c++11 -fopenmp
+
+USE_EIGEN=1
+EIG_INC=/usr/include/eigen3
+
+HDF_INC=/usr/include/hdf5/serial/
+HDF_LIB=/usr/lib/x86_64-linux-gnu//hdf5/serial/
+LUA_INC=/usr/include/lua5.3
+LUA_L=lua5.3
+
+
+include make.exec

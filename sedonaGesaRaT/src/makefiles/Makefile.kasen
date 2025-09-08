@@ -1,0 +1,13 @@
+CXX   = mpicxx
+CXXFLAGS = -g -pedantic -Wall -std=c++11
+
+# Set to USE_EIGEN = 1 if you want to use eigen for NLTE
+USE_EIGEN = 1
+EIG_INC = /opt/homebrew/include/eigen3
+
+# location of lua 
+LUA_INC = /opt/homebrew/include/lua
+LUA_LIB = /opt/homebrew/lib
+HDF_INC = /opt/homebrew/include
+
+include make.exec
